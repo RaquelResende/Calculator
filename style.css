@@ -1,0 +1,40 @@
+:root{
+    --bg-gradient: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    --glass-bg: rgba(30, 41, 59, 0.7);
+    --text-white: #ffffffff;
+    --text-gray: #64748b;
+    --orange-primary: #f97316;
+    --orange-hover: #fb923c;
+    --btn-bg: rgba(30, 41, 59, 0.4);
+    --btn-hover: rgba(51, 65, 85, 0.8);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body{
+
+    font-family: 'Inter', sans-serif;
+    background: var(--bg-gradient);
+    min-height:100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+}
+.calculadora-card{
+     width:100%;
+     max-width: 320px;
+     background: var(--glass-bg);
+     backdrop-filter: blur(12px);
+     -webkit-backdrop-filter:blur(12px);
+     border: 1px solid rgba(255, 255, 255,0.1);
+     border-radius: 5rem;
+     padding: 1.5rem;
+     box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+
+    }
